@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exams-cleanings",
+    "name": "Exams and Cleanings",
+    "category": "Preventive",
+    "duration": "45-60 min",
+    "description": "Comprehensive oral exam with digital X-rays, professional cleaning, and a written summary of findings. We check for cavities, gum disease, oral cancer, and bite issues.",
+    "details": "Includes periodontal charting, intraoral photos, and a personalized hygiene plan. We send you home with a printed treatment plan the same day."
+  },
+  {
+    "id": "fillings",
+    "name": "Tooth-Colored Fillings",
+    "category": "Restorative",
+    "duration": "30-45 min",
+    "description": "Composite resin fillings that match your natural tooth color. We remove decay and restore the tooth in a single visit.",
+    "details": "We use BPA-free composite materials. Most fillings are completed in one appointment with local anesthesia."
+  },
+  {
+    "id": "crowns-bridges",
+    "name": "Crowns and Bridges",
+    "category": "Restorative",
+    "duration": "2 visits, 60 min each",
+    "description": "Custom porcelain crowns and bridges to restore damaged or missing teeth. Impressions taken in-office, fabricated by a Maui-based lab.",
+    "details": "We work with a local ceramics lab for precise color matching. Temporary crowns are placed while your permanent restoration is crafted."
+  },
+  {
+    "id": "root-canals",
+    "name": "Root Canal Therapy",
+    "category": "Restorative",
+    "duration": "60-90 min",
+    "description": "Treatment to save a tooth with infected or damaged pulp. Performed with modern rotary instruments and digital imaging for precision.",
+    "details": "Most root canals are completed in a single visit. We use electronic apex locators and warm vertical condensation for thorough treatment."
+  },
+  {
+    "id": "teeth-whitening",
+    "name": "Teeth Whitening",
+    "category": "Cosmetic",
+    "duration": "60 min in-office or take-home kit",
+    "description": "Professional-grade whitening that works. In-office treatment uses LED-activated gel; take-home kits include custom-fitted trays.",
+    "details": "In-office sessions typically lighten teeth 3-8 shades in one visit. Take-home kits produce gradual results over 2 weeks."
+  },
+  {
+    "id": "extractions",
+    "name": "Extractions",
+    "category": "Surgical",
+    "duration": "30-60 min",
+    "description": "Simple and surgical extractions performed with care. Includes wisdom teeth removal when needed.",
+    "details": "Post-extraction instructions and follow-up scheduling are provided the same day. We coordinate with oral surgeons for complex cases."
+  }
+]

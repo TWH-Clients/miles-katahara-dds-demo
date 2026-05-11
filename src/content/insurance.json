@@ -1,0 +1,26 @@
+[
+  {
+    "name": "HMSA",
+    "fullName": "Hawaii Medical Service Association",
+    "status": "In-Network",
+    "note": "Preferred provider. Preventive visits covered at 100%. Basic restorative covered at 80% after deductible."
+  },
+  {
+    "name": "UHA",
+    "fullName": "University Health Alliance",
+    "status": "In-Network",
+    "note": "Accepted for dental plans. Cleanings and exams covered fully. Major work covered at 50-60%."
+  },
+  {
+    "name": "HMAA",
+    "fullName": "Hawaii Management Alliance Association",
+    "status": "In-Network",
+    "note": "Full preventive coverage. Restorative and cosmetic coverage varies by plan tier."
+  },
+  {
+    "name": "Kaiser",
+    "fullName": "Kaiser Permanente Dental",
+    "status": "Out-of-Network",
+    "note": "We can see Kaiser dental patients at out-of-network rates. We provide the claim paperwork."
+  }
+]

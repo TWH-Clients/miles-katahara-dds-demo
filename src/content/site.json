@@ -1,0 +1,26 @@
+{
+  "name": "Miles Katahara DDS",
+  "tagline": "Your family dentist in Kahului since 2003",
+  "phone": "(808) 871-6611",
+  "email": "info@mileskatahara.com",
+  "address": {
+    "street": "140 Hoohana St, Suite 204",
+    "city": "Kahului",
+    "state": "HI",
+    "zip": "96732",
+    "island": "Maui"
+  },
+  "hours": {
+    "monday": "8:00 AM - 5:00 PM",
+    "tuesday": "8:00 AM - 5:00 PM",
+    "wednesday": "8:00 AM - 5:00 PM",
+    "thursday": "8:00 AM - 5:00 PM",
+    "friday": "8:00 AM - 2:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed"
+  },
+  "googleMapsQuery": "140+Hoohana+St+%23+204+Kahului+HI+96732",
+  "socials": {
+    "google": "https://maps.google.com/?cid=8959453336582582621"
+  }
+}

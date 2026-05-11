@@ -1,0 +1,9 @@
+{
+  "name": "miles-katahara-dds-demo",
+  "account_id": "b48e2aa941d2c698a4a0a9b0153c568b",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "dist",
+    "not_found_handling": "single-page-application"
+  }
+}

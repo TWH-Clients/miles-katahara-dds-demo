@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Dr. Miles Katahara",
+    "title": "DMD, General Dentist",
+    "bio": "Dr. Katahara has served Maui families for over two decades. He earned his Doctor of Dental Medicine from the University of the Pacific and completed advanced training in cosmetic and restorative dentistry. Born and raised on Maui, he returned home to build a practice rooted in honest communication, thorough exams, and treatment plans that respect both your health and your budget.",
+    "credentials": ["DMD, University of the Pacific", "Hawaii Dental License", "ADA Member", "Hawaii Dental Association"],
+    "photo": "https://images.unsplash.com/photo-Fg9tr2cIZBk?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "name": "Leilani Reyes",
+    "title": "RDH, Dental Hygienist",
+    "bio": "Leilani has been with the practice for 12 years. She holds a degree in Dental Hygiene from the University of Hawaii and is known for putting patients at ease during cleanings. She takes time to explain what she sees and what you can do at home.",
+    "credentials": ["RDH, University of Hawaii", "Hawaii Dental Hygiene License"],
+    "photo": "https://images.unsplash.com/photo-_4xStiTXY1o?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "name": "Amy Nakamura",
+    "title": "Office Manager",
+    "bio": "Amy handles scheduling, insurance verification, and billing. She has worked in Maui dental offices for 15 years and can answer most insurance questions before you sit in the chair.",
+    "credentials": [],
+    "photo": "https://images.unsplash.com/photo-fBiJxs5GhaM?auto=format&fit=crop&w=600&q=80"
+  }
+]
